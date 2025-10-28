@@ -1,0 +1,135 @@
+.skills-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 2rem 1rem;
+  background: none;
+}
+
+.title-container {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 2rem;
+  width: 100%;
+}
+
+/* --- Card Style --- */
+.Card {
+  flex: 1 1 300px;
+  max-width: 350px;
+  min-width: 250px;
+  height: auto;
+  padding: 1.2rem;
+  border-radius: 1rem;
+  text-align: center;
+  transform: scale(0.3);
+  opacity: 0;
+  transition: all 0.8s ease;
+  background: none; /* transparent background */
+  color: var(--helio-gray);
+  border: 2px solid var(--helio-gray); /* clean visible border */
+  box-shadow: none;
+}
+
+.Card.show {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.Card:hover {
+  border-color: var(--yellow); /* subtle hover highlight */
+  box-shadow: 0 0 10px rgba(255, 255, 0, 0.3); /* soft glow */
+  transition: all 0.3s ease-in-out;
+}
+
+.Card-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.skills-images img {
+  height: 10rem;
+  width: 10rem;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.Card-inner h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.Card-inner p {
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0 1rem;
+  line-height: 1.5;
+  color: var(--helio-gray);
+}
+
+/* --- Medium screens (tablets) --- */
+@media screen and (max-width: 900px) {
+  .title-container h2 {
+    font-size: 2.2rem;
+  }
+
+  .skills-images img {
+    height: 8.5rem;
+    width: 8.5rem;
+  }
+
+  .Card-inner h3 {
+    font-size: 1.3rem;
+  }
+
+  .Card-inner p {
+    font-size: 0.95rem;
+  }
+}
+
+/* --- Small screens (phones) --- */
+@media screen and (max-width: 600px) {
+  .skills-wrapper {
+    padding: 1rem 0.5rem;
+  }
+
+  .title-container h2 {
+    font-size: 1.8rem;
+  }
+
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .Card {
+    width: 90%;
+    max-width: 22rem;
+  }
+
+  .skills-images img {
+    height: 7rem;
+    width: 7rem;
+  }
+
+  .Card-inner h3 {
+    font-size: 1.2rem;
+  }
+
+  .Card-inner p {
+    font-size: 0.95rem;
+    padding: 0 0.5rem;
+  }
+}

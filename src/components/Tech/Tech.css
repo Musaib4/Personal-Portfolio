@@ -1,0 +1,152 @@
+.stack-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 4rem 1rem;
+  margin-bottom: 5rem;
+}
+
+.stack-container h3 {
+  font-size: 2rem;
+  margin: 1rem auto;
+  color: var(--bigtitles);
+  text-align: center;
+}
+
+#dark .stack-container h3 {
+  background-image: var(--gradient-subtitle);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* -------- FLEX BOX LAYOUT -------- */
+.big-flex-box {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+/* ---------- LEFT SIDE (ICONS) ---------- */
+.left-side {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  width: 22rem;
+  min-height: 25rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: none;
+}
+
+.left-side img {
+  height: 5rem;
+  width: 5rem;
+  object-fit: contain;
+  transition: transform 0.8s ease;
+}
+
+.left-side img:hover {
+  transform: rotateZ(360deg);
+}
+
+/* ---------- RIGHT SIDE (DESCRIPTION) ---------- */
+.right-side {
+  width: 30rem;
+  max-width: 90%;
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: var(--bigtitles);
+  text-align: left;
+  transform: translateX(150px);
+  opacity: 0;
+}
+
+.right-side.show {
+  transition: all 0.9s ease;
+  transform: translateX(0);
+  opacity: 1;
+}
+
+#dark .right-side {
+  color: var(--helio-gray);
+}
+
+.right-side p {
+  text-align: justify;
+}
+
+.right-side strong {
+  color: var(--yellow);
+}
+
+/* ---------- RESPONSIVE ADJUSTMENTS ---------- */
+@media screen and (max-width: 900px) {
+  .stack-container h3 {
+    font-size: 1.7rem;
+  }
+
+  .left-side {
+    width: 18rem;
+    gap: 1rem;
+  }
+
+  .left-side img {
+    height: 4rem;
+    width: 4rem;
+  }
+
+  .right-side {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .stack-container {
+    padding: 3rem 1rem;
+    margin-bottom: 4rem;
+  }
+
+  .stack-container h3 {
+    font-size: 1.5rem;
+  }
+
+  .big-flex-box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .left-side {
+    width: 90%;
+    max-width: 20rem;
+    min-height: auto;
+    padding: 1rem 0.5rem;
+  }
+
+  .left-side img {
+    height: 3.5rem;
+    width: 3.5rem;
+  }
+
+  .right-side {
+    width: 100%;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    text-align: center;
+    transform: none;
+    opacity: 1;
+  }
+
+  .right-side p {
+    text-align: center;
+  }
+}
