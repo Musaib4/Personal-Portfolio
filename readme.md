@@ -1,8 +1,8 @@
-# 🌟 Musab’s Developer Portfolio  
+# 🌟 Musaib’s Developer Portfolio  
 [![Portfolio Preview](src/assets/herobg.jpg)](https://github.com/Musaib4/Portfolio)
 
 ## 🚀 About Me  
-Hi, I’m **Musab**, a passionate developer and 2nd-year **B.Sc. Information Technology** student at **SP College, Cluster University Srinagar**.  
+Hi, I’m **Musaib**, a passionate developer and 4th-year **B.Sc. Information Technology** student at **SP College, Cluster University Srinagar**.  
 I’m on a mission to become a **full-stack developer**, continuously learning, building, and refining my craft.
 
 Beyond coding, I’m a **cricket enthusiast** — the game has shaped my teamwork, discipline, and focus under pressure, all of which reflect in my approach to development.
@@ -127,7 +127,7 @@ npm run build
 
 I’d love to connect, collaborate, or discuss new ideas!  
 
-📧 **Email:** [musaibmisger0@gmail.com](mailto:musaibmisger0@gmail.com)  
+📧 **Email:** [misgermusaib@gmail.com](mailto:misgermusaib@gmail.com)  
 💼 **LinkedIn:** [linkedin.com/in/musaib4](https://linkedin.com/in/musaib4) *(add once you create it)*  
 💻 **GitHub:** [github.com/Musaib4](https://github.com/Musaib4)
 
@@ -140,4 +140,5 @@ If you like my work, don’t forget to **leave a star ⭐ on the repo** — it r
 
 ---
 
-© **2025 Musab** — Built with ❤️ using **React**, **Vite**, and endless curiosity.
+© **2025 Musaib** — Built with ❤️ using **React**, **Vite**, and endless curiosity.
+# Personal-Portfolio
